@@ -1,0 +1,56 @@
+<DOCTYPE hmtl>
+<html>
+    <head>
+        <title>Formulario de producto</title>
+        <body>
+            <h1><center>Registro de Nuevo Producto</center></h1>
+            <p class="subtitulo"><center>Rellene el siguiente formulario para registrar un nuevo producto.</center></p>
+        <from>
+            <label>Nombre del producto</label><br>
+            <input type="text" required><br><br> 
+            <label>SKU del producto</label><br>
+            <input tupe="text" required><br><br>
+            <label>descripcion del producto</label><br>
+            <textarea type="descripcion"></textarea><br><br>
+            <label>Categoria del producto</label><br>
+            <input type="radio" name=" categoria" value="jeans">Jeans<br>
+            <input type="radio" name=" categoria" value="vestidos">Vestidos<br>
+            <input type="radio" name=" categoria" value="camisas">Camisas<br>
+            <input type="radio" name=" categoria" value="accesorios">accesorios<br>
+            <input type="radio" name=" categoria" value="Calzado">Calzado<br><br>
+            <label>Fabricante/provedor</label><br>
+            <select name="fabricante">
+              <option value="fabricante">Zara</option>
+              <option value="fabricante">Mattelsa</option>
+              <option value="fabricante">Velvet rose</option>
+            </select><br><br>
+            <label>Opciones</label><br>
+            <input type="checkbox">Producto destacado<br>
+            <input type="checkbox">Disponible para envio<br><br>
+            <label>Fecha de lanzamiento:</label><br>
+            <input type="date" name="fecha"><br><br>
+            <label>Hora</label><br>
+            <input type="time" name="hora"><br><br>
+            <label>Color principal</label><br>
+            <input type="color" name="color"><br><br>
+            <label>Calidad en stock</label><br>
+            <input type="number"name="calidad" min="0"><br><br>
+            <label>Calidad del producto</label><br>
+            <input type="range" name="calidad" min="0" max="10"><br><br>
+            <label>URL del producto</label><br>
+            <input type="url" name="url" placeholder="https://url.com"><br><br>
+            <label>Email de soporte</label><br>
+            <input type="email" name="email" placeholder="email@gmail/hotmail.com"><br><br>
+            <label>Telefono de contacto</label><br>
+            <input type="tel" name="telefono" placeholder="123-456-7890"><br><br>
+            <label>Buscar etiquetas</label><br>
+            <input type="search" name="etiquetas" placeholder="Buscar..."><br><br>
+            <label>Imagenes del prducto</label><br>
+            <input type="file" name="imagenes" multiple><br><br>
+            <input type="reset" value="Limpiar Formulario">
+            <input type="submit" value="Registrar Producto">
+
+        </from>
+        </body>
+    </head>
+</html>
